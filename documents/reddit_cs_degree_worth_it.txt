@@ -1,0 +1,26 @@
+r/UTSA  •  Posted by u/incoming_freshman26  •  6 mo. ago
+
+Is the UTSA CS degree actually worth it for jobs?
+
+Got into UTSA for Computer Science. Out-of-state tuition is a real cost for me so I want to know honestly: does this degree actually lead to a job? Be real with me.
+
+133 Upvotes  •  Share  •  Save  •  Hide  •  Report
+91% Upvoted
+
+level 1  •  u/grad_2024_swe  •  6 mo. ago
+Yes, with the usual caveat that the degree opens the door and your own projects and internships get you through it. A few concrete things: the program is ABET accredited, which some employers and grad schools care about. The CS career fair every semester is solid, and a lot of companies recruit through Handshake. San Antonio has real tech employers, USAA and Rackspace are big local ones, plus a lot of cybersecurity and defense work because of the military presence. I had two internships before graduating and got a full-time SWE offer.
+241 points  •  Reply  •  Share  •  Report
+
+level 2  •  u/cyber_sec_grad  •  6 mo. ago
+The cybersecurity angle is underrated. UTSA is a designated Center of Academic Excellence in cyber and there's a ton of security hiring in SA. If you lean into that you'll be in demand.
+87 points  •  Reply  •  Share  •  Report
+
+level 1  •  u/research_roadrunner  •  6 mo. ago
+One thing people sleep on: you can do undergrad research with professors here if you ask. I emailed a prof whose work looked interesting, joined their lab, and that research plus a paper made my grad school application way stronger. The opportunity is there but you have to go get it, nobody hands it to you.
+112 points  •  Reply  •  Share  •  Report
+
+level 1  •  u/honest_alum  •  6 mo. ago
+Worth it but it's what you make of it. The students who just do coursework and nothing else struggle in the job market. The ones who do internships, go to the career fair, build a couple real projects, and maybe do a co-op all land jobs. The degree is the floor, not the ceiling.
+156 points  •  Reply  •  Share  •  Report
+
+About Community  •  r/UTSA  •  42k members  •  Created Jan 2012

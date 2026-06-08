@@ -1,0 +1,25 @@
+r/UTSA  •  Posted by u/scheduling_stress  •  3 mo. ago
+
+CS 3443: Halvorsen or the other section?
+
+Registration is coming up and there are two sections of Application Programming. One is Halvorsen, the other is a different prof. Which should I take?
+
+29 Upvotes  •  Share  •  Save  •  Hide  •  Report
+
+level 1  •  u/oop_andy  •  3 mo. ago
+Take Halvorsen if you actually want to learn OOP well. Yes his exams are strictly from the lecture slides so you have to show up, and yes the final isn't curved which catches people off guard. But you come out of his section actually understanding inheritance, polymorphism, and design. The other section is easier on paper but you learn less.
+63 points  •  Reply  •  Share  •  Report
+
+level 2  •  u/scheduling_stress (OP)  •  3 mo. ago
+That's the tradeoff I was afraid of. Easier vs more useful.
+14 points  •  Reply  •  Share  •  Report
+
+level 1  •  u/transfer_student_99  •  3 mo. ago
+Halvorsen's group project is no joke (25% of the grade, teams of 4) but it's the kind of thing you can actually put on a resume and talk about in interviews. I described my 3443 project in an internship interview and it came up for a solid five minutes. The easier section's project is more of a toy.
+38 points  •  Reply  •  Share  •  Report
+
+level 1  •  u/just_pass_me  •  3 mo. ago
+Counterpoint: if you're slammed that semester and just need to get the requirement done, the other section is genuinely less stressful. Not everything has to be maximum rigor. Depends on your load.
+21 points  •  Reply  •  Share  •  Report
+
+About Community  •  r/UTSA  •  42k members  •  Created Jan 2012

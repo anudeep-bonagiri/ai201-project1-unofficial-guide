@@ -1,0 +1,32 @@
+Skip to main content | Home | Find a Professor | Add Rating | Log In
+
+<div class="professor-header">
+Professor Dr. Camille Boudreaux
+Department: Computer Science &amp; Engineering
+University of Texas at San Antonio (UTSA)
+Course most reviewed: CS 1713 Introduction to Computer Programming
+Quality 4.3 / 5 &nbsp; Difficulty 2.2 / 5 &nbsp; Would take again: 86%
+</div>
+
+<div class="review">
+CS 1713 &middot; Taken Fall 2025 &middot; Grade: A
+If you are new to programming, Boudreaux is the professor you want for intro. The course is in Python and it is genuinely beginner friendly. There are a lot of small auto-graded assignments rather than a few huge ones, so you get constant low-stakes practice instead of one scary project.
+Tags: GOOD FOR BEGINNERS, EASY A IF YOU KEEP UP
+Helpful (30) | Not helpful (1) | Report | Share
+</div>
+
+<div class="review">
+CS 1713 &middot; Taken Spring 2025 &middot; Grade: A
+She is incredibly responsive on the class Discord. You can ask a question at 11pm before an assignment is due and she or a TA will often answer. That alone makes the class far less stressful than other intro sections. It is an easy A as long as you keep up with the weekly assignments.
+Tags: RESPONSIVE, EASY A IF YOU KEEP UP
+Helpful (26) | Not helpful (0) | Report | Share
+</div>
+
+<div class="review">
+CS 1713 &middot; Taken Fall 2024 &middot; Grade: B+
+Covers the fundamentals well: variables, loops, functions, lists and dictionaries, and a gentle intro to classes at the end. Nothing is a trick. The only people who struggle are the ones who fall behind on the weekly assignments and then try to cram, which does not work in a programming class.
+Tags: GOOD FOR BEGINNERS, FAIR
+Helpful (18) | Not helpful (2) | Report | Share
+</div>
+
+We use cookies to improve your experience. Accept | Manage preferences

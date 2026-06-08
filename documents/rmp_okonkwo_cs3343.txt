@@ -1,0 +1,39 @@
+Skip to main content | Home | Find a Professor | Add Rating | Log In
+
+<div class="professor-header">
+Professor Dr. Chidi Okonkwo
+Department: Computer Science &amp; Engineering
+University of Texas at San Antonio (UTSA)
+Course most reviewed: CS 3343 Analysis of Algorithms
+Quality 4.4 / 5 &nbsp; Difficulty 4.2 / 5 &nbsp; Would take again: 88%
+</div>
+
+<div class="review">
+CS 3343 &middot; Taken Fall 2025 &middot; Grade: A-
+Okonkwo runs Algorithms straight out of the CLRS textbook (Cormen, Introduction to Algorithms). He literally lectures from it and the problem sets map to the chapters, so unlike most CS classes here you actually need to read the book. Buy it or find a PDF. If you keep up with CLRS you will be fine.
+Tags: TEXTBOOK REQUIRED, RESPECTED
+Helpful (33) | Not helpful (1) | Report | Share
+</div>
+
+<div class="review">
+CS 3343 &middot; Taken Spring 2025 &middot; Grade: B+
+This class is theory heavy and there are proofs on the exams. You have to actually prove correctness and derive Big-O, it is not just coding. There is a problem set basically every week. It is a lot but the weekly sets keep you honest so you are not cramming at the end.
+Tags: TEST HEAVY, LOTS OF HOMEWORK
+Helpful (29) | Not helpful (2) | Report | Share
+</div>
+
+<div class="review">
+CS 3343 &middot; Taken Fall 2024 &middot; Grade: A
+Best explainer in the department. He makes dynamic programming and graph algorithms actually click. Exams are hard but completely doable if you do the practice problems he posts. Take him seriously, do the CLRS readings, and do every practice set, and you will learn a ton.
+Tags: AMAZING LECTURES, RESPECTED, INSPIRATIONAL
+Helpful (45) | Not helpful (0) | Report | Share
+</div>
+
+<div class="review">
+CS 3343 &middot; Taken Spring 2024 &middot; Grade: B
+Fair grader. The median on exams is low because the proofs are hard, but he scales thoughtfully. Master recurrence relations and the master theorem early, they come back constantly. Do not skip the graph unit, it is heavily tested.
+Tags: FAIR, TEST HEAVY
+Helpful (18) | Not helpful (1) | Report | Share
+</div>
+
+We use cookies to improve your experience. Accept | Manage preferences

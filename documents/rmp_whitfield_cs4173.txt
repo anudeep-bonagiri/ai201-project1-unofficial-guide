@@ -1,0 +1,32 @@
+Skip to main content | Home | Find a Professor | Add Rating | Log In
+
+<div class="professor-header">
+Professor Dr. Dana Whitfield
+Department: Computer Science &amp; Engineering
+University of Texas at San Antonio (UTSA)
+Course most reviewed: CS 4173 Computer and Information Security
+Quality 4.5 / 5 &nbsp; Difficulty 3.5 / 5 &nbsp; Would take again: 89%
+</div>
+
+<div class="review">
+CS 4173 &middot; Taken Fall 2025 &middot; Grade: A
+Whitfield's security class is built around hands-on CTF-style labs instead of dry lectures. You break into deliberately vulnerable systems, exploit buffer overflows, crack weak crypto, and do web exploitation. UTSA has a strong cybersecurity reputation and this class is a big reason why. Easily my favorite class.
+Tags: HANDS ON, INSPIRATIONAL, AMAZING LECTURES
+Helpful (40) | Not helpful (0) | Report | Share
+</div>
+
+<div class="review">
+CS 4173 &middot; Taken Spring 2025 &middot; Grade: A-
+She gives extra credit for participating in real CTF competitions, which is awesome because you learn a ton and pad your grade at the same time. The class is group friendly, a lot of the labs you can pair up on. If you are into security at all, take this.
+Tags: EXTRA CREDIT, GROUP FRIENDLY
+Helpful (28) | Not helpful (1) | Report | Share
+</div>
+
+<div class="review">
+CS 4173 &middot; Taken Fall 2024 &middot; Grade: B+
+Engaging and genuinely current. She brings in real-world breaches as case studies. The labs can be frustrating when an exploit will not land, but that is the whole point, you learn persistence. Office hours help when you are stuck on a lab. Not an easy A but very rewarding.
+Tags: ENGAGING, RESPECTED
+Helpful (19) | Not helpful (2) | Report | Share
+</div>
+
+We use cookies to improve your experience. Accept | Manage preferences

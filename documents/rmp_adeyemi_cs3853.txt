@@ -1,0 +1,32 @@
+Skip to main content | Home | Find a Professor | Add Rating | Log In
+
+<div class="professor-header">
+Professor Dr. Tunde Adeyemi
+Department: Computer Science &amp; Engineering
+University of Texas at San Antonio (UTSA)
+Course most reviewed: CS 3853 Computer Architecture
+Quality 3.3 / 5 &nbsp; Difficulty 4.3 / 5 &nbsp; Would take again: 60%
+</div>
+
+<div class="review">
+CS 3853 &middot; Taken Fall 2025 &middot; Grade: B
+Computer Architecture with Adeyemi is heavy on MIPS assembly and there is a Verilog component near the end for the hardware side. If you have never written assembly, the first few weeks are a shock. Once it clicks it is fine, but budget extra time early on for the assembly assignments.
+Tags: TOUGH GRADER, GET READY TO WORK
+Helpful (24) | Not helpful (1) | Report | Share
+</div>
+
+<div class="review">
+CS 3853 &middot; Taken Spring 2025 &middot; Grade: C+
+The exams are hard and there is no curve, so what you earn is what you get. Pipelining, caches, and hazards show up heavily on the exams. The lectures are honestly dry, but his posted notes are thorough and complete, so you can learn everything from the notes if you study them carefully.
+Tags: TEST HEAVY, NO CURVE
+Helpful (31) | Not helpful (3) | Report | Share
+</div>
+
+<div class="review">
+CS 3853 &middot; Taken Fall 2024 &middot; Grade: B-
+Dry delivery but he clearly knows the material cold. Read the notes, do the practice problems on caches and pipelining hazards, and you will be okay. Do not rely on a curve because there is not one. The Verilog project at the end is more forgiving than the assembly work.
+Tags: KNOWS HIS STUFF, NO CURVE
+Helpful (17) | Not helpful (0) | Report | Share
+</div>
+
+We use cookies to improve your experience. Accept | Manage preferences

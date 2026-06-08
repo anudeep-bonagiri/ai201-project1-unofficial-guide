@@ -1,0 +1,587 @@
+[
+  {
+    "id": "discord_cs3443_project_guide__0",
+    "text": "#cs3443-help \u2014 pinned message \u2014 UTSA CS Student Discord\n\n==== CS 3443 Group Project Survival Guide (pinned by @TA_jordan) ====",
+    "chunk_index": 0,
+    "source": "discord_cs3443_project_guide.txt",
+    "source_type": "Student Discord",
+    "professor": "n/a",
+    "course": "CS 3443"
+  },
+  {
+    "id": "discord_cs3443_project_guide__1",
+    "text": "@TA_jordan:\nThe project is a Java desktop application with a GUI (Swing). You work in teams of 4 and it is worth 25% of your final grade, so it is not something you can blow off. There are three graded checkpoints across the semester, not just one final due date, so you cannot procrastinate it all to the end. Checkpoint 1 is the design and class diagram, checkpoint 2 is a working partial build, checkpoint 3 is the full demo.",
+    "chunk_index": 1,
+    "source": "discord_cs3443_project_guide.txt",
+    "source_type": "Student Discord",
+    "professor": "n/a",
+    "course": "CS 3443"
+  },
+  {
+    "id": "discord_cs3443_project_guide__2",
+    "text": "@maria_g:\nBiggest tip: USE GIT from day one. Every semester a team loses work because they were emailing zip files around. Make a private repo, everyone commits, done.\n\n@kevin_t:\nThe free-rider problem is real on 4 person teams. Halvorsen does a confidential peer evaluation at the end and it actually affects individual grades, so if someone ghosts your team, document it and report it in the peer eval. He takes it seriously.",
+    "chunk_index": 2,
+    "source": "discord_cs3443_project_guide.txt",
+    "source_type": "Student Discord",
+    "professor": "n/a",
+    "course": "CS 3443"
+  },
+  {
+    "id": "discord_cs3443_project_guide__3",
+    "text": "@TA_jordan:\nPick teammates whose schedules overlap with yours. The teams that fail are not the ones that lack skill, they are the ones that can never meet. Also start checkpoint 1 early because the class diagram drives everything else.\n\n@sam_dev:\nReminder that since exams in this class come from the slides, do not let the project eat ALL your time and tank the exams. Balance it. The project is 25% but the exams together are more than that.\n\n@TA_jordan:",
+    "chunk_index": 3,
+    "source": "discord_cs3443_project_guide.txt",
+    "source_type": "Student Discord",
+    "professor": "n/a",
+    "course": "CS 3443"
+  },
+  {
+    "id": "reddit_best_cs_electives__0",
+    "text": "r/UTSA \u2022 Posted by u/roadrunner_cs \u2022 4 mo. ago\n\nBest CS electives for Fall 2026? Trying to plan my schedule\n\nTitle says it. I'm a junior CS major and need to fill two upper-division electives. What's actually worth taking? Looking for classes that teach you something useful, not just easy A's (though I won't complain about those either).",
+    "chunk_index": 0,
+    "source": "reddit_best_cs_electives.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 4783"
+  },
+  {
+    "id": "reddit_best_cs_electives__1",
+    "text": "level 1 \u2022 u/byte_me_512 \u2022 4 mo. ago\nTanaka's Machine Learning (CS 4783) hands down. Most popular elective in the department for a reason. Python, real Kaggle-style final project, and it's the class that gets people internships. Only catch is it fills up in literally minutes, so register the second your window opens. Also make sure you've done linear algebra first.",
+    "chunk_index": 1,
+    "source": "reddit_best_cs_electives.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 4783"
+  },
+  {
+    "id": "reddit_best_cs_electives__2",
+    "text": "level 2 \u2022 u/sa_techie \u2022 4 mo. ago\nSeconding Tanaka. Got my ML internship because of that final project. Worth the registration stress.\n\nlevel 1 \u2022 u/null_pointer_exc \u2022 4 mo. ago\nIf you have any interest in security take Whitfield's CS 4173. It's all CTF-style labs, super hands on, and she gives extra credit for doing real CTF competitions. UTSA's cyber program is legit and her class is the best part of it.",
+    "chunk_index": 2,
+    "source": "reddit_best_cs_electives.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 4783"
+  },
+  {
+    "id": "reddit_best_cs_electives__3",
+    "text": "level 1 \u2022 u/deadlock_dan \u2022 4 mo. ago\nReal talk, the most important scheduling advice in this whole thread: do NOT take Reyes's Operating Systems (CS 3733) and Okonkwo's Algorithms (CS 3343) in the same semester. Both are brutal workloads on their own. OS has four huge C projects and Algorithms has weekly problem sets plus proof-based exams. People who double up on them regret it every single time. Space them out.",
+    "chunk_index": 3,
+    "source": "reddit_best_cs_electives.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 4783"
+  },
+  {
+    "id": "reddit_best_cs_electives__4",
+    "text": "level 2 \u2022 u/roadrunner_cs (OP) \u2022 4 mo. ago\nOof okay good to know, I was literally about to put both in the same semester.\n\nlevel 1 \u2022 u/functional_fox \u2022 4 mo. ago\nIf you want a lighter semester, Lindqvist's Programming Languages (CS 3723) is interesting and low workload. Haskell and Prolog. Good to pair with a heavy class.",
+    "chunk_index": 4,
+    "source": "reddit_best_cs_electives.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 4783"
+  },
+  {
+    "id": "reddit_course_sequencing__0",
+    "text": "r/UTSA \u2022 Posted by u/planning_ahead_cs \u2022 5 mo. ago\n\nWhat order should I take the core CS classes in? (UTSA CS)\n\nSophomore CS major trying to map out my next few semesters. What's a sane order for the core sequence so I don't overload myself?",
+    "chunk_index": 0,
+    "source": "reddit_course_sequencing.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 1713"
+  },
+  {
+    "id": "reddit_course_sequencing__1",
+    "text": "level 1 \u2022 u/senior_sendoff \u2022 5 mo. ago\nGeneral path most people follow: CS 1713 Intro (Python, take Boudreaux) then CS 2123 Data Structures (Patel, C and pointers) since that's the gatekeeper for everything. After 2123 you can branch into CS 3343 Algorithms, CS 3733 Operating Systems, CS 3853 Architecture, and CS 3723 Programming Languages.",
+    "chunk_index": 1,
+    "source": "reddit_course_sequencing.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 1713"
+  },
+  {
+    "id": "reddit_course_sequencing__2",
+    "text": "level 2 \u2022 u/deadlock_dan \u2022 5 mo. ago\nAnd again for the people in the back: do not stack OS (3733) and Algorithms (3343) in the same semester. Both are workload monsters. I split them and was much happier.",
+    "chunk_index": 2,
+    "source": "reddit_course_sequencing.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 1713"
+  },
+  {
+    "id": "reddit_course_sequencing__3",
+    "text": "level 1 \u2022 u/balance_is_key \u2022 5 mo. ago\nPair a hard class with a lighter one. So if you're taking Reyes OS, put Lindqvist Programming Languages (light, Haskell and Prolog) next to it, not Adeyemi Architecture (no curve, hard exams). Mixing one heavy and one light per semester keeps your GPA and sanity intact.",
+    "chunk_index": 3,
+    "source": "reddit_course_sequencing.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 1713"
+  },
+  {
+    "id": "reddit_course_sequencing__4",
+    "text": "level 1 \u2022 u/ml_bound \u2022 5 mo. ago\nPlan your prereqs for ML early. If you want Tanaka's CS 4783 senior year, make sure you've knocked out linear algebra and stats beforehand, because he assumes it and the class fills instantly so you can't afford to retake it.",
+    "chunk_index": 4,
+    "source": "reddit_course_sequencing.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 1713"
+  },
+  {
+    "id": "reddit_cs_degree_worth_it__0",
+    "text": "r/UTSA \u2022 Posted by u/incoming_freshman26 \u2022 6 mo. ago\n\nIs the UTSA CS degree actually worth it for jobs?\n\nGot into UTSA for Computer Science. Out-of-state tuition is a real cost for me so I want to know honestly: does this degree actually lead to a job? Be real with me.",
+    "chunk_index": 0,
+    "source": "reddit_cs_degree_worth_it.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "n/a"
+  },
+  {
+    "id": "reddit_cs_degree_worth_it__1",
+    "text": "level 1 \u2022 u/grad_2024_swe \u2022 6 mo. ago\nYes, with the usual caveat that the degree opens the door and your own projects and internships get you through it. A few concrete things: the program is ABET accredited, which some employers and grad schools care about. The CS career fair every semester is solid, and a lot of companies recruit through Handshake. San Antonio has real tech employers, USAA and Rackspace are big local ones, plus a lot of cybersecurity and defense work because of the military pr",
+    "chunk_index": 1,
+    "source": "reddit_cs_degree_worth_it.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "n/a"
+  },
+  {
+    "id": "reddit_cs_degree_worth_it__2",
+    "text": "al ones, plus a lot of cybersecurity and defense work because of the military presence. I had two internships before graduating and got a full-time SWE offer.",
+    "chunk_index": 2,
+    "source": "reddit_cs_degree_worth_it.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "n/a"
+  },
+  {
+    "id": "reddit_cs_degree_worth_it__3",
+    "text": "level 2 \u2022 u/cyber_sec_grad \u2022 6 mo. ago\nThe cybersecurity angle is underrated. UTSA is a designated Center of Academic Excellence in cyber and there's a ton of security hiring in SA. If you lean into that you'll be in demand.",
+    "chunk_index": 3,
+    "source": "reddit_cs_degree_worth_it.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "n/a"
+  },
+  {
+    "id": "reddit_cs_degree_worth_it__4",
+    "text": "level 1 \u2022 u/research_roadrunner \u2022 6 mo. ago\nOne thing people sleep on: you can do undergrad research with professors here if you ask. I emailed a prof whose work looked interesting, joined their lab, and that research plus a paper made my grad school application way stronger. The opportunity is there but you have to go get it, nobody hands it to you.",
+    "chunk_index": 4,
+    "source": "reddit_cs_degree_worth_it.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "n/a"
+  },
+  {
+    "id": "reddit_cs_degree_worth_it__5",
+    "text": "level 1 \u2022 u/honest_alum \u2022 6 mo. ago\nWorth it but it's what you make of it. The students who just do coursework and nothing else struggle in the job market. The ones who do internships, go to the career fair, build a couple real projects, and maybe do a co-op all land jobs. The degree is the floor, not the ceiling.",
+    "chunk_index": 5,
+    "source": "reddit_cs_degree_worth_it.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "n/a"
+  },
+  {
+    "id": "reddit_halvorsen_section_compare__0",
+    "text": "r/UTSA \u2022 Posted by u/scheduling_stress \u2022 3 mo. ago\n\nCS 3443: Halvorsen or the other section?\n\nRegistration is coming up and there are two sections of Application Programming. One is Halvorsen, the other is a different prof. Which should I take?",
+    "chunk_index": 0,
+    "source": "reddit_halvorsen_section_compare.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 3443"
+  },
+  {
+    "id": "reddit_halvorsen_section_compare__1",
+    "text": "level 1 \u2022 u/oop_andy \u2022 3 mo. ago\nTake Halvorsen if you actually want to learn OOP well. Yes his exams are strictly from the lecture slides so you have to show up, and yes the final isn't curved which catches people off guard. But you come out of his section actually understanding inheritance, polymorphism, and design. The other section is easier on paper but you learn less.\n\nlevel 2 \u2022 u/scheduling_stress (OP) \u2022 3 mo. ago\nThat's the tradeoff I was afraid of. Easier vs more useful.",
+    "chunk_index": 1,
+    "source": "reddit_halvorsen_section_compare.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 3443"
+  },
+  {
+    "id": "reddit_halvorsen_section_compare__2",
+    "text": "level 1 \u2022 u/transfer_student_99 \u2022 3 mo. ago\nHalvorsen's group project is no joke (25% of the grade, teams of 4) but it's the kind of thing you can actually put on a resume and talk about in interviews. I described my 3443 project in an internship interview and it came up for a solid five minutes. The easier section's project is more of a toy.",
+    "chunk_index": 2,
+    "source": "reddit_halvorsen_section_compare.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 3443"
+  },
+  {
+    "id": "reddit_halvorsen_section_compare__3",
+    "text": "level 1 \u2022 u/just_pass_me \u2022 3 mo. ago\nCounterpoint: if you're slammed that semester and just need to get the requirement done, the other section is genuinely less stressful. Not everything has to be maximum rigor. Depends on your load.",
+    "chunk_index": 3,
+    "source": "reddit_halvorsen_section_compare.txt",
+    "source_type": "Reddit r/UTSA",
+    "professor": "n/a",
+    "course": "CS 3443"
+  },
+  {
+    "id": "rmp_adeyemi_cs3853__0",
+    "text": "Professor Dr. Tunde Adeyemi\nDepartment: Computer Science & Engineering\nUniversity of Texas at San Antonio (UTSA)\nCourse most reviewed: CS 3853 Computer Architecture\nQuality 3.3 / 5 Difficulty 4.3 / 5 Would take again: 60%",
+    "chunk_index": 0,
+    "source": "rmp_adeyemi_cs3853.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Adeyemi",
+    "course": "CS 3853"
+  },
+  {
+    "id": "rmp_adeyemi_cs3853__1",
+    "text": "CS 3853 \u00b7 Taken Fall 2025 \u00b7 Grade: B\nComputer Architecture with Adeyemi is heavy on MIPS assembly and there is a Verilog component near the end for the hardware side. If you have never written assembly, the first few weeks are a shock. Once it clicks it is fine, but budget extra time early on for the assembly assignments.",
+    "chunk_index": 1,
+    "source": "rmp_adeyemi_cs3853.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Adeyemi",
+    "course": "CS 3853"
+  },
+  {
+    "id": "rmp_adeyemi_cs3853__2",
+    "text": "CS 3853 \u00b7 Taken Spring 2025 \u00b7 Grade: C+\nThe exams are hard and there is no curve, so what you earn is what you get. Pipelining, caches, and hazards show up heavily on the exams. The lectures are honestly dry, but his posted notes are thorough and complete, so you can learn everything from the notes if you study them carefully.",
+    "chunk_index": 2,
+    "source": "rmp_adeyemi_cs3853.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Adeyemi",
+    "course": "CS 3853"
+  },
+  {
+    "id": "rmp_adeyemi_cs3853__3",
+    "text": "CS 3853 \u00b7 Taken Fall 2024 \u00b7 Grade: B-\nDry delivery but he clearly knows the material cold. Read the notes, do the practice problems on caches and pipelining hazards, and you will be okay. Do not rely on a curve because there is not one. The Verilog project at the end is more forgiving than the assembly work.",
+    "chunk_index": 3,
+    "source": "rmp_adeyemi_cs3853.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Adeyemi",
+    "course": "CS 3853"
+  },
+  {
+    "id": "rmp_boudreaux_cs1713__0",
+    "text": "Professor Dr. Camille Boudreaux\nDepartment: Computer Science & Engineering\nUniversity of Texas at San Antonio (UTSA)\nCourse most reviewed: CS 1713 Introduction to Computer Programming\nQuality 4.3 / 5 Difficulty 2.2 / 5 Would take again: 86%",
+    "chunk_index": 0,
+    "source": "rmp_boudreaux_cs1713.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Boudreaux",
+    "course": "CS 1713"
+  },
+  {
+    "id": "rmp_boudreaux_cs1713__1",
+    "text": "CS 1713 \u00b7 Taken Fall 2025 \u00b7 Grade: A\nIf you are new to programming, Boudreaux is the professor you want for intro. The course is in Python and it is genuinely beginner friendly. There are a lot of small auto-graded assignments rather than a few huge ones, so you get constant low-stakes practice instead of one scary project.",
+    "chunk_index": 1,
+    "source": "rmp_boudreaux_cs1713.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Boudreaux",
+    "course": "CS 1713"
+  },
+  {
+    "id": "rmp_boudreaux_cs1713__2",
+    "text": "CS 1713 \u00b7 Taken Spring 2025 \u00b7 Grade: A\nShe is incredibly responsive on the class Discord. You can ask a question at 11pm before an assignment is due and she or a TA will often answer. That alone makes the class far less stressful than other intro sections. It is an easy A as long as you keep up with the weekly assignments.",
+    "chunk_index": 2,
+    "source": "rmp_boudreaux_cs1713.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Boudreaux",
+    "course": "CS 1713"
+  },
+  {
+    "id": "rmp_boudreaux_cs1713__3",
+    "text": "CS 1713 \u00b7 Taken Fall 2024 \u00b7 Grade: B+\nCovers the fundamentals well: variables, loops, functions, lists and dictionaries, and a gentle intro to classes at the end. Nothing is a trick. The only people who struggle are the ones who fall behind on the weekly assignments and then try to cram, which does not work in a programming class.",
+    "chunk_index": 3,
+    "source": "rmp_boudreaux_cs1713.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Boudreaux",
+    "course": "CS 1713"
+  },
+  {
+    "id": "rmp_halvorsen_cs3443__0",
+    "text": "Professor Dr. Erik Halvorsen\nDepartment: Computer Science & Engineering\nUniversity of Texas at San Antonio (UTSA)\nCourse most reviewed: CS 3443 Application Programming\nQuality 4.1 / 5 Difficulty 3.8 / 5 Would take again: 82%",
+    "chunk_index": 0,
+    "source": "rmp_halvorsen_cs3443.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Halvorsen",
+    "course": "CS 3443"
+  },
+  {
+    "id": "rmp_halvorsen_cs3443__1",
+    "text": "CS 3443 \u00b7 Taken Fall 2025 \u00b7 Grade: A\nThe single most important thing to know about Halvorsen is that his exams come straight from the lecture slides, not the textbook. I barely opened the textbook all semester and still got an A because I went to every class and rewrote the slides in my own words. If you try to study from the book you will waste your time, because he tests what he says out loud in lecture.",
+    "chunk_index": 1,
+    "source": "rmp_halvorsen_cs3443.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Halvorsen",
+    "course": "CS 3443"
+  },
+  {
+    "id": "rmp_halvorsen_cs3443__2",
+    "text": "CS 3443 \u00b7 Taken Spring 2025 \u00b7 Grade: B+\nAttendance basically is required even though he never takes roll. He drops little concepts in lecture that show up on exams and are nowhere in the readings. The midterm is curved, which saved a lot of people, but heads up: the final is NOT curved. A lot of us assumed it would be and got burned. Plan for the final to be your raw score.",
+    "chunk_index": 2,
+    "source": "rmp_halvorsen_cs3443.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Halvorsen",
+    "course": "CS 3443"
+  },
+  {
+    "id": "rmp_halvorsen_cs3443__3",
+    "text": "CS 3443 \u00b7 Taken Fall 2024 \u00b7 Grade: A-\nThere is a semester-long group project (teams of 4) that is worth 25% of your grade. It is a Java desktop application and it is a real time commitment, so pick your teammates carefully. Other than the project the workload is fair. His office hours are genuinely useful, he will sit with you and walk through your code instead of just pointing at documentation.",
+    "chunk_index": 3,
+    "source": "rmp_halvorsen_cs3443.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Halvorsen",
+    "course": "CS 3443"
+  },
+  {
+    "id": "rmp_halvorsen_cs3443__4",
+    "text": "CS 3443 \u00b7 Taken Spring 2024 \u00b7 Grade: B\nTough but completely fair. He answers Canvas messages within a day. The OOP material (inheritance, interfaces, generics) is taught really clearly. Just do not fall behind, because each lecture builds on the last one and it snowballs fast if you skip.",
+    "chunk_index": 4,
+    "source": "rmp_halvorsen_cs3443.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Halvorsen",
+    "course": "CS 3443"
+  },
+  {
+    "id": "rmp_lindqvist_cs3723__0",
+    "text": "Professor Dr. Sven Lindqvist\nDepartment: Computer Science & Engineering\nUniversity of Texas at San Antonio (UTSA)\nCourse most reviewed: CS 3723 Programming Languages\nQuality 3.4 / 5 Difficulty 2.6 / 5 Would take again: 70%",
+    "chunk_index": 0,
+    "source": "rmp_lindqvist_cs3723.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Lindqvist",
+    "course": "CS 3723"
+  },
+  {
+    "id": "rmp_lindqvist_cs3723__1",
+    "text": "CS 3723 \u00b7 Taken Fall 2025 \u00b7 Grade: A\nProgramming Languages with Lindqvist covers Haskell and Prolog, so you get a real taste of functional and logic programming after years of Java and C. It is a refreshing change. The workload is light compared to OS or Algorithms. If you want a breather semester this is a good elective to slot in.",
+    "chunk_index": 1,
+    "source": "rmp_lindqvist_cs3723.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Lindqvist",
+    "course": "CS 3723"
+  },
+  {
+    "id": "rmp_lindqvist_cs3723__2",
+    "text": "CS 3723 \u00b7 Taken Spring 2025 \u00b7 Grade: A-\nGrading is lenient and the concepts are interesting (type systems, lambda calculus, lazy evaluation). The downside is the lectures are kind of disorganized and the slides get posted late, sometimes the night before the exam. You have to be okay teaching yourself a bit from the Haskell docs.",
+    "chunk_index": 2,
+    "source": "rmp_lindqvist_cs3723.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Lindqvist",
+    "course": "CS 3723"
+  },
+  {
+    "id": "rmp_lindqvist_cs3723__3",
+    "text": "CS 3723 \u00b7 Taken Fall 2024 \u00b7 Grade: B+\nDo not expect heavy projects. It is mostly small assignments writing recursive functions in Haskell and a few Prolog logic puzzles. Conceptually it stretches your brain in a good way. Just stay on top of the readings since the lecture pacing is uneven.",
+    "chunk_index": 3,
+    "source": "rmp_lindqvist_cs3723.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Lindqvist",
+    "course": "CS 3723"
+  },
+  {
+    "id": "rmp_okonkwo_cs3343__0",
+    "text": "Professor Dr. Chidi Okonkwo\nDepartment: Computer Science & Engineering\nUniversity of Texas at San Antonio (UTSA)\nCourse most reviewed: CS 3343 Analysis of Algorithms\nQuality 4.4 / 5 Difficulty 4.2 / 5 Would take again: 88%",
+    "chunk_index": 0,
+    "source": "rmp_okonkwo_cs3343.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Okonkwo",
+    "course": "CS 3343"
+  },
+  {
+    "id": "rmp_okonkwo_cs3343__1",
+    "text": "CS 3343 \u00b7 Taken Fall 2025 \u00b7 Grade: A-\nOkonkwo runs Algorithms straight out of the CLRS textbook (Cormen, Introduction to Algorithms). He literally lectures from it and the problem sets map to the chapters, so unlike most CS classes here you actually need to read the book. Buy it or find a PDF. If you keep up with CLRS you will be fine.",
+    "chunk_index": 1,
+    "source": "rmp_okonkwo_cs3343.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Okonkwo",
+    "course": "CS 3343"
+  },
+  {
+    "id": "rmp_okonkwo_cs3343__2",
+    "text": "CS 3343 \u00b7 Taken Spring 2025 \u00b7 Grade: B+\nThis class is theory heavy and there are proofs on the exams. You have to actually prove correctness and derive Big-O, it is not just coding. There is a problem set basically every week. It is a lot but the weekly sets keep you honest so you are not cramming at the end.",
+    "chunk_index": 2,
+    "source": "rmp_okonkwo_cs3343.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Okonkwo",
+    "course": "CS 3343"
+  },
+  {
+    "id": "rmp_okonkwo_cs3343__3",
+    "text": "CS 3343 \u00b7 Taken Fall 2024 \u00b7 Grade: A\nBest explainer in the department. He makes dynamic programming and graph algorithms actually click. Exams are hard but completely doable if you do the practice problems he posts. Take him seriously, do the CLRS readings, and do every practice set, and you will learn a ton.",
+    "chunk_index": 3,
+    "source": "rmp_okonkwo_cs3343.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Okonkwo",
+    "course": "CS 3343"
+  },
+  {
+    "id": "rmp_okonkwo_cs3343__4",
+    "text": "CS 3343 \u00b7 Taken Spring 2024 \u00b7 Grade: B\nFair grader. The median on exams is low because the proofs are hard, but he scales thoughtfully. Master recurrence relations and the master theorem early, they come back constantly. Do not skip the graph unit, it is heavily tested.",
+    "chunk_index": 4,
+    "source": "rmp_okonkwo_cs3343.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Okonkwo",
+    "course": "CS 3343"
+  },
+  {
+    "id": "rmp_patel_cs2123__0",
+    "text": "Professor Dr. Anika Patel\nDepartment: Computer Science & Engineering\nUniversity of Texas at San Antonio (UTSA)\nCourse most reviewed: CS 2123 Data Structures\nQuality 3.9 / 5 Difficulty 4.0 / 5 Would take again: 75%",
+    "chunk_index": 0,
+    "source": "rmp_patel_cs2123.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Patel",
+    "course": "CS 2123"
+  },
+  {
+    "id": "rmp_patel_cs2123__1",
+    "text": "CS 2123 \u00b7 Taken Fall 2025 \u00b7 Grade: B\nData Structures with Patel is all in C, which means pointers and manual memory management. This is the class where you finally have to understand malloc, free, and segfaults. If you are shaky on pointers from CS 1713, review them before week one because the linked list and tree assignments hit fast.",
+    "chunk_index": 1,
+    "source": "rmp_patel_cs2123.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Patel",
+    "course": "CS 2123"
+  },
+  {
+    "id": "rmp_patel_cs2123__2",
+    "text": "CS 2123 \u00b7 Taken Spring 2025 \u00b7 Grade: A-\nThere is a lab basically every week and she is very strict about academic integrity. She runs every submission through MOSS to catch copied code, so do not even share snippets with friends. People got caught. Write your own code. The TAs are genuinely helpful though if you go to lab hours.",
+    "chunk_index": 2,
+    "source": "rmp_patel_cs2123.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Patel",
+    "course": "CS 2123"
+  },
+  {
+    "id": "rmp_patel_cs2123__3",
+    "text": "CS 2123 \u00b7 Taken Fall 2024 \u00b7 Grade: B+\nThe curve is generous, which takes a lot of the stress off. The exams are harder than the labs but the curve evens it out. Hash tables and binary search trees are the big topics. Honestly a fair class, just do not procrastinate the pointer-heavy assignments.",
+    "chunk_index": 3,
+    "source": "rmp_patel_cs2123.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Patel",
+    "course": "CS 2123"
+  },
+  {
+    "id": "rmp_patel_cs2123__4",
+    "text": "CS 2123 \u00b7 Taken Spring 2024 \u00b7 Grade: B\nGo to the TA lab hours. The TAs in this class are some of the best in the department and they will help you debug your memory leaks with valgrind. The material is foundational for everything after, so actually learn it instead of just passing.",
+    "chunk_index": 4,
+    "source": "rmp_patel_cs2123.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Patel",
+    "course": "CS 2123"
+  },
+  {
+    "id": "rmp_reyes_cs3733__0",
+    "text": "Professor Dr. Marisol Reyes\nDepartment: Computer Science & Engineering\nUniversity of Texas at San Antonio (UTSA)\nCourse most reviewed: CS 3733 Operating Systems\nQuality 3.2 / 5 Difficulty 4.7 / 5 Would take again: 58%",
+    "chunk_index": 0,
+    "source": "rmp_reyes_cs3733.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Reyes",
+    "course": "CS 3733"
+  },
+  {
+    "id": "rmp_reyes_cs3733__1",
+    "text": "CS 3733 \u00b7 Taken Fall 2025 \u00b7 Grade: B\nOperating Systems with Reyes is the hardest class I have taken at UTSA so far. There are four big projects and they are all in C using pthreads. The scheduler project and the memory allocator project ate entire weekends. The number one piece of advice everyone gives is start the project the day it drops, do not wait, because you will need every day.",
+    "chunk_index": 1,
+    "source": "rmp_reyes_cs3733.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Reyes",
+    "course": "CS 3733"
+  },
+  {
+    "id": "rmp_reyes_cs3733__2",
+    "text": "CS 3733 \u00b7 Taken Spring 2025 \u00b7 Grade: C+\nHer autograder is brutal. It is strict and there is almost no partial credit, so if your code segfaults on one edge case you can lose a huge chunk of points even if the logic is basically right. Test your own code against weird inputs before you submit. The lectures move very fast and she assumes you already know C well.",
+    "chunk_index": 2,
+    "source": "rmp_reyes_cs3733.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Reyes",
+    "course": "CS 3733"
+  },
+  {
+    "id": "rmp_reyes_cs3733__3",
+    "text": "CS 3733 \u00b7 Taken Fall 2024 \u00b7 Grade: B-\nThere is a curve but it is small, do not count on it to save you. Concurrency, deadlock, virtual memory, file systems, it is a ton of material. That said, you genuinely learn operating systems for real. If you can survive it you will be way more comfortable in systems interviews. Just respect the workload.",
+    "chunk_index": 3,
+    "source": "rmp_reyes_cs3733.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Reyes",
+    "course": "CS 3733"
+  },
+  {
+    "id": "rmp_reyes_cs3733__4",
+    "text": "CS 3733 \u00b7 Taken Spring 2024 \u00b7 Grade: B+\nGo to her office hours for the projects. She will not write the code for you but she will point at exactly where your pthread mutex logic is wrong, which saves hours. Do not take this class in a semester where you also have a heavy course load. It will dominate your time.",
+    "chunk_index": 4,
+    "source": "rmp_reyes_cs3733.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Reyes",
+    "course": "CS 3733"
+  },
+  {
+    "id": "rmp_tanaka_cs4783__0",
+    "text": "Professor Dr. Kenji Tanaka\nDepartment: Computer Science & Engineering\nUniversity of Texas at San Antonio (UTSA)\nCourse most reviewed: CS 4783 Machine Learning\nQuality 4.6 / 5 Difficulty 3.9 / 5 Would take again: 91%",
+    "chunk_index": 0,
+    "source": "rmp_tanaka_cs4783.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Tanaka",
+    "course": "CS 4783"
+  },
+  {
+    "id": "rmp_tanaka_cs4783__1",
+    "text": "CS 4783 \u00b7 Taken Fall 2025 \u00b7 Grade: A\nTanaka's Machine Learning is the most popular CS elective and it shows. Everything is in Python with numpy and scikit-learn. The final project is open ended, you pick your own dataset and problem, and it is run like a Kaggle competition with a class leaderboard. Easily the most fun project I did at UTSA.",
+    "chunk_index": 1,
+    "source": "rmp_tanaka_cs4783.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Tanaka",
+    "course": "CS 4783"
+  },
+  {
+    "id": "rmp_tanaka_cs4783__2",
+    "text": "CS 4783 \u00b7 Taken Spring 2025 \u00b7 Grade: A-\nHeads up on prereqs: you really need linear algebra and basic statistics going in. He moves quickly through gradient descent and the math behind the models, and people without the linear algebra background struggled. If you have that foundation it is very manageable and genuinely rewarding.",
+    "chunk_index": 2,
+    "source": "rmp_tanaka_cs4783.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Tanaka",
+    "course": "CS 4783"
+  },
+  {
+    "id": "rmp_tanaka_cs4783__3",
+    "text": "CS 4783 \u00b7 Taken Fall 2024 \u00b7 Grade: B+\nThis class fills up within minutes of your registration window opening, so have it ready in your cart and register the second it opens. It is extremely popular and there is always a waitlist. Worth the hassle though, it is the class that got me my internship.",
+    "chunk_index": 3,
+    "source": "rmp_tanaka_cs4783.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Tanaka",
+    "course": "CS 4783"
+  },
+  {
+    "id": "rmp_tanaka_cs4783__4",
+    "text": "CS 4783 \u00b7 Taken Spring 2024 \u00b7 Grade: A\nCovers the standard ML lineup: linear and logistic regression, decision trees, SVMs, k-means, and an intro to neural networks at the end. Lectures are clear and he ties everything back to real applications. Do the optional readings, they help on the exams.",
+    "chunk_index": 4,
+    "source": "rmp_tanaka_cs4783.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Tanaka",
+    "course": "CS 4783"
+  },
+  {
+    "id": "rmp_whitfield_cs4173__0",
+    "text": "Professor Dr. Dana Whitfield\nDepartment: Computer Science & Engineering\nUniversity of Texas at San Antonio (UTSA)\nCourse most reviewed: CS 4173 Computer and Information Security\nQuality 4.5 / 5 Difficulty 3.5 / 5 Would take again: 89%",
+    "chunk_index": 0,
+    "source": "rmp_whitfield_cs4173.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Whitfield",
+    "course": "CS 4173"
+  },
+  {
+    "id": "rmp_whitfield_cs4173__1",
+    "text": "CS 4173 \u00b7 Taken Fall 2025 \u00b7 Grade: A\nWhitfield's security class is built around hands-on CTF-style labs instead of dry lectures. You break into deliberately vulnerable systems, exploit buffer overflows, crack weak crypto, and do web exploitation. UTSA has a strong cybersecurity reputation and this class is a big reason why. Easily my favorite class.",
+    "chunk_index": 1,
+    "source": "rmp_whitfield_cs4173.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Whitfield",
+    "course": "CS 4173"
+  },
+  {
+    "id": "rmp_whitfield_cs4173__2",
+    "text": "CS 4173 \u00b7 Taken Spring 2025 \u00b7 Grade: A-\nShe gives extra credit for participating in real CTF competitions, which is awesome because you learn a ton and pad your grade at the same time. The class is group friendly, a lot of the labs you can pair up on. If you are into security at all, take this.",
+    "chunk_index": 2,
+    "source": "rmp_whitfield_cs4173.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Whitfield",
+    "course": "CS 4173"
+  },
+  {
+    "id": "rmp_whitfield_cs4173__3",
+    "text": "CS 4173 \u00b7 Taken Fall 2024 \u00b7 Grade: B+\nEngaging and genuinely current. She brings in real-world breaches as case studies. The labs can be frustrating when an exploit will not land, but that is the whole point, you learn persistence. Office hours help when you are stuck on a lab. Not an easy A but very rewarding.",
+    "chunk_index": 3,
+    "source": "rmp_whitfield_cs4173.txt",
+    "source_type": "RateMyProfessors",
+    "professor": "Dr. Whitfield",
+    "course": "CS 4173"
+  }
+]

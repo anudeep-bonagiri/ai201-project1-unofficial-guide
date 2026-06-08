@@ -1,0 +1,32 @@
+Skip to main content | Home | Find a Professor | Add Rating | Log In
+
+<div class="professor-header">
+Professor Dr. Sven Lindqvist
+Department: Computer Science &amp; Engineering
+University of Texas at San Antonio (UTSA)
+Course most reviewed: CS 3723 Programming Languages
+Quality 3.4 / 5 &nbsp; Difficulty 2.6 / 5 &nbsp; Would take again: 70%
+</div>
+
+<div class="review">
+CS 3723 &middot; Taken Fall 2025 &middot; Grade: A
+Programming Languages with Lindqvist covers Haskell and Prolog, so you get a real taste of functional and logic programming after years of Java and C. It is a refreshing change. The workload is light compared to OS or Algorithms. If you want a breather semester this is a good elective to slot in.
+Tags: LIGHT WORKLOAD, INTERESTING
+Helpful (16) | Not helpful (1) | Report | Share
+</div>
+
+<div class="review">
+CS 3723 &middot; Taken Spring 2025 &middot; Grade: A-
+Grading is lenient and the concepts are interesting (type systems, lambda calculus, lazy evaluation). The downside is the lectures are kind of disorganized and the slides get posted late, sometimes the night before the exam. You have to be okay teaching yourself a bit from the Haskell docs.
+Tags: LENIENT, DISORGANIZED
+Helpful (22) | Not helpful (3) | Report | Share
+</div>
+
+<div class="review">
+CS 3723 &middot; Taken Fall 2024 &middot; Grade: B+
+Do not expect heavy projects. It is mostly small assignments writing recursive functions in Haskell and a few Prolog logic puzzles. Conceptually it stretches your brain in a good way. Just stay on top of the readings since the lecture pacing is uneven.
+Tags: CONCEPTUAL, LIGHT WORKLOAD
+Helpful (14) | Not helpful (0) | Report | Share
+</div>
+
+We use cookies to improve your experience. Accept | Manage preferences

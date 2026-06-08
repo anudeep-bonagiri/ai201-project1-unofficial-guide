@@ -1,0 +1,37 @@
+r/UTSA  •  Posted by u/roadrunner_cs  •  4 mo. ago
+
+Best CS electives for Fall 2026? Trying to plan my schedule
+
+Title says it. I'm a junior CS major and need to fill two upper-division electives. What's actually worth taking? Looking for classes that teach you something useful, not just easy A's (though I won't complain about those either).
+
+47 Upvotes  •  Share  •  Save  •  Hide  •  Report
+89% Upvoted
+
+level 1  •  u/byte_me_512  •  4 mo. ago
+Tanaka's Machine Learning (CS 4783) hands down. Most popular elective in the department for a reason. Python, real Kaggle-style final project, and it's the class that gets people internships. Only catch is it fills up in literally minutes, so register the second your window opens. Also make sure you've done linear algebra first.
+312 points  •  Reply  •  Share  •  Report
+
+level 2  •  u/sa_techie  •  4 mo. ago
+Seconding Tanaka. Got my ML internship because of that final project. Worth the registration stress.
+98 points  •  Reply  •  Share  •  Report
+
+level 1  •  u/null_pointer_exc  •  4 mo. ago
+If you have any interest in security take Whitfield's CS 4173. It's all CTF-style labs, super hands on, and she gives extra credit for doing real CTF competitions. UTSA's cyber program is legit and her class is the best part of it.
+204 points  •  Reply  •  Share  •  Report
+
+level 1  •  u/deadlock_dan  •  4 mo. ago
+Real talk, the most important scheduling advice in this whole thread: do NOT take Reyes's Operating Systems (CS 3733) and Okonkwo's Algorithms (CS 3343) in the same semester. Both are brutal workloads on their own. OS has four huge C projects and Algorithms has weekly problem sets plus proof-based exams. People who double up on them regret it every single time. Space them out.
+278 points  •  Reply  •  Share  •  Report
+
+level 2  •  u/roadrunner_cs (OP)  •  4 mo. ago
+Oof okay good to know, I was literally about to put both in the same semester.
+54 points  •  Reply  •  Share  •  Report
+
+level 2  •  u/comment removed by moderator
+[deleted]
+
+level 1  •  u/functional_fox  •  4 mo. ago
+If you want a lighter semester, Lindqvist's Programming Languages (CS 3723) is interesting and low workload. Haskell and Prolog. Good to pair with a heavy class.
+71 points  •  Reply  •  Share  •  Report
+
+About Community  •  r/UTSA  •  42k members  •  Created Jan 2012

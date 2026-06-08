@@ -1,0 +1,39 @@
+Skip to main content | Home | Find a Professor | Add Rating | Log In
+
+<div class="professor-header">
+Professor Dr. Anika Patel
+Department: Computer Science &amp; Engineering
+University of Texas at San Antonio (UTSA)
+Course most reviewed: CS 2123 Data Structures
+Quality 3.9 / 5 &nbsp; Difficulty 4.0 / 5 &nbsp; Would take again: 75%
+</div>
+
+<div class="review">
+CS 2123 &middot; Taken Fall 2025 &middot; Grade: B
+Data Structures with Patel is all in C, which means pointers and manual memory management. This is the class where you finally have to understand malloc, free, and segfaults. If you are shaky on pointers from CS 1713, review them before week one because the linked list and tree assignments hit fast.
+Tags: POINTERS, GET READY TO WORK
+Helpful (28) | Not helpful (2) | Report | Share
+</div>
+
+<div class="review">
+CS 2123 &middot; Taken Spring 2025 &middot; Grade: A-
+There is a lab basically every week and she is very strict about academic integrity. She runs every submission through MOSS to catch copied code, so do not even share snippets with friends. People got caught. Write your own code. The TAs are genuinely helpful though if you go to lab hours.
+Tags: BEWARE OF MOSS, HELPFUL TAS
+Helpful (35) | Not helpful (1) | Report | Share
+</div>
+
+<div class="review">
+CS 2123 &middot; Taken Fall 2024 &middot; Grade: B+
+The curve is generous, which takes a lot of the stress off. The exams are harder than the labs but the curve evens it out. Hash tables and binary search trees are the big topics. Honestly a fair class, just do not procrastinate the pointer-heavy assignments.
+Tags: GENEROUS CURVE, FAIR
+Helpful (21) | Not helpful (0) | Report | Share
+</div>
+
+<div class="review">
+CS 2123 &middot; Taken Spring 2024 &middot; Grade: B
+Go to the TA lab hours. The TAs in this class are some of the best in the department and they will help you debug your memory leaks with valgrind. The material is foundational for everything after, so actually learn it instead of just passing.
+Tags: HELPFUL TAS, RESPECTED
+Helpful (19) | Not helpful (2) | Report | Share
+</div>
+
+We use cookies to improve your experience. Accept | Manage preferences

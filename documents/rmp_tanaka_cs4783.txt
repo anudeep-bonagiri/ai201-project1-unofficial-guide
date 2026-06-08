@@ -1,0 +1,39 @@
+Skip to main content | Home | Find a Professor | Add Rating | Log In
+
+<div class="professor-header">
+Professor Dr. Kenji Tanaka
+Department: Computer Science &amp; Engineering
+University of Texas at San Antonio (UTSA)
+Course most reviewed: CS 4783 Machine Learning
+Quality 4.6 / 5 &nbsp; Difficulty 3.9 / 5 &nbsp; Would take again: 91%
+</div>
+
+<div class="review">
+CS 4783 &middot; Taken Fall 2025 &middot; Grade: A
+Tanaka's Machine Learning is the most popular CS elective and it shows. Everything is in Python with numpy and scikit-learn. The final project is open ended, you pick your own dataset and problem, and it is run like a Kaggle competition with a class leaderboard. Easily the most fun project I did at UTSA.
+Tags: AMAZING LECTURES, PROJECT HEAVY, INSPIRATIONAL
+Helpful (52) | Not helpful (0) | Report | Share
+</div>
+
+<div class="review">
+CS 4783 &middot; Taken Spring 2025 &middot; Grade: A-
+Heads up on prereqs: you really need linear algebra and basic statistics going in. He moves quickly through gradient descent and the math behind the models, and people without the linear algebra background struggled. If you have that foundation it is very manageable and genuinely rewarding.
+Tags: PREREQS MATTER, RESPECTED
+Helpful (37) | Not helpful (2) | Report | Share
+</div>
+
+<div class="review">
+CS 4783 &middot; Taken Fall 2024 &middot; Grade: B+
+This class fills up within minutes of your registration window opening, so have it ready in your cart and register the second it opens. It is extremely popular and there is always a waitlist. Worth the hassle though, it is the class that got me my internship.
+Tags: HARD TO GET INTO, RESPECTED
+Helpful (44) | Not helpful (1) | Report | Share
+</div>
+
+<div class="review">
+CS 4783 &middot; Taken Spring 2024 &middot; Grade: A
+Covers the standard ML lineup: linear and logistic regression, decision trees, SVMs, k-means, and an intro to neural networks at the end. Lectures are clear and he ties everything back to real applications. Do the optional readings, they help on the exams.
+Tags: CLEAR LECTURES, INSPIRATIONAL
+Helpful (29) | Not helpful (0) | Report | Share
+</div>
+
+We use cookies to improve your experience. Accept | Manage preferences

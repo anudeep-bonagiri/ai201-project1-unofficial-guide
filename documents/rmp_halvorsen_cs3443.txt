@@ -1,0 +1,39 @@
+Skip to main content | Home | Find a Professor | Add Rating | Log In
+
+<div class="professor-header">
+Professor Dr. Erik Halvorsen
+Department: Computer Science &amp; Engineering
+University of Texas at San Antonio (UTSA)
+Course most reviewed: CS 3443 Application Programming
+Quality 4.1 / 5 &nbsp; Difficulty 3.8 / 5 &nbsp; Would take again: 82%
+</div>
+
+<div class="review">
+CS 3443 &middot; Taken Fall 2025 &middot; Grade: A
+The single most important thing to know about Halvorsen is that his exams come straight from the lecture slides, not the textbook. I barely opened the textbook all semester and still got an A because I went to every class and rewrote the slides in my own words. If you try to study from the book you will waste your time, because he tests what he says out loud in lecture.
+Tags: TOUGH GRADER, ATTENDANCE MATTERS, LECTURE HEAVY
+Helpful (24) | Not helpful (2) | Report | Share
+</div>
+
+<div class="review">
+CS 3443 &middot; Taken Spring 2025 &middot; Grade: B+
+Attendance basically is required even though he never takes roll. He drops little concepts in lecture that show up on exams and are nowhere in the readings. The midterm is curved, which saved a lot of people, but heads up: the final is NOT curved. A lot of us assumed it would be and got burned. Plan for the final to be your raw score.
+Tags: ATTENDANCE MATTERS, EXAM HEAVY
+Helpful (31) | Not helpful (1) | Report | Share
+</div>
+
+<div class="review">
+CS 3443 &middot; Taken Fall 2024 &middot; Grade: A-
+There is a semester-long group project (teams of 4) that is worth 25% of your grade. It is a Java desktop application and it is a real time commitment, so pick your teammates carefully. Other than the project the workload is fair. His office hours are genuinely useful, he will sit with you and walk through your code instead of just pointing at documentation.
+Tags: GROUP PROJECTS, RESPECTED, HELPFUL OFFICE HOURS
+Helpful (19) | Not helpful (0) | Report | Share
+</div>
+
+<div class="review">
+CS 3443 &middot; Taken Spring 2024 &middot; Grade: B
+Tough but completely fair. He answers Canvas messages within a day. The OOP material (inheritance, interfaces, generics) is taught really clearly. Just do not fall behind, because each lecture builds on the last one and it snowballs fast if you skip.
+Tags: CLEAR LECTURES, RESPECTED
+Helpful (15) | Not helpful (3) | Report | Share
+</div>
+
+We use cookies to improve your experience. Accept | Manage preferences

@@ -1,0 +1,25 @@
+#cs3443-help  —  pinned message  —  UTSA CS Student Discord
+
+==== CS 3443 Group Project Survival Guide (pinned by @TA_jordan) ====
+
+[pin] Posting this every semester because the same questions come up. This is the unofficial guide to surviving the Halvorsen 3443 group project.
+
+@TA_jordan:
+The project is a Java desktop application with a GUI (Swing). You work in teams of 4 and it is worth 25% of your final grade, so it is not something you can blow off. There are three graded checkpoints across the semester, not just one final due date, so you cannot procrastinate it all to the end. Checkpoint 1 is the design and class diagram, checkpoint 2 is a working partial build, checkpoint 3 is the full demo.
+
+@maria_g:
+Biggest tip: USE GIT from day one. Every semester a team loses work because they were emailing zip files around. Make a private repo, everyone commits, done.
+
+@kevin_t:
+The free-rider problem is real on 4 person teams. Halvorsen does a confidential peer evaluation at the end and it actually affects individual grades, so if someone ghosts your team, document it and report it in the peer eval. He takes it seriously.
+
+@TA_jordan:
+Pick teammates whose schedules overlap with yours. The teams that fail are not the ones that lack skill, they are the ones that can never meet. Also start checkpoint 1 early because the class diagram drives everything else.
+
+@sam_dev:
+Reminder that since exams in this class come from the slides, do not let the project eat ALL your time and tank the exams. Balance it. The project is 25% but the exams together are more than that.
+
+@TA_jordan:
+Good point. React 👍 if this helped. Closing the thread, ask new questions in the main channel.
+
+[12 reactions]  •  Today at 2:14 PM

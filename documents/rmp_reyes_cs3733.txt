@@ -1,0 +1,39 @@
+Skip to main content | Home | Find a Professor | Add Rating | Log In
+
+<div class="professor-header">
+Professor Dr. Marisol Reyes
+Department: Computer Science &amp; Engineering
+University of Texas at San Antonio (UTSA)
+Course most reviewed: CS 3733 Operating Systems
+Quality 3.2 / 5 &nbsp; Difficulty 4.7 / 5 &nbsp; Would take again: 58%
+</div>
+
+<div class="review">
+CS 3733 &middot; Taken Fall 2025 &middot; Grade: B
+Operating Systems with Reyes is the hardest class I have taken at UTSA so far. There are four big projects and they are all in C using pthreads. The scheduler project and the memory allocator project ate entire weekends. The number one piece of advice everyone gives is start the project the day it drops, do not wait, because you will need every day.
+Tags: TOUGH GRADER, LOTS OF HOMEWORK, SKIP CLASS? YOU WONT PASS
+Helpful (41) | Not helpful (2) | Report | Share
+</div>
+
+<div class="review">
+CS 3733 &middot; Taken Spring 2025 &middot; Grade: C+
+Her autograder is brutal. It is strict and there is almost no partial credit, so if your code segfaults on one edge case you can lose a huge chunk of points even if the logic is basically right. Test your own code against weird inputs before you submit. The lectures move very fast and she assumes you already know C well.
+Tags: TEST HEAVY, GRADED BY FEW THINGS
+Helpful (38) | Not helpful (1) | Report | Share
+</div>
+
+<div class="review">
+CS 3733 &middot; Taken Fall 2024 &middot; Grade: B-
+There is a curve but it is small, do not count on it to save you. Concurrency, deadlock, virtual memory, file systems, it is a ton of material. That said, you genuinely learn operating systems for real. If you can survive it you will be way more comfortable in systems interviews. Just respect the workload.
+Tags: RESPECTED, TOUGH GRADER
+Helpful (22) | Not helpful (0) | Report | Share
+</div>
+
+<div class="review">
+CS 3733 &middot; Taken Spring 2024 &middot; Grade: B+
+Go to her office hours for the projects. She will not write the code for you but she will point at exactly where your pthread mutex logic is wrong, which saves hours. Do not take this class in a semester where you also have a heavy course load. It will dominate your time.
+Tags: HELPFUL OFFICE HOURS, LOTS OF HOMEWORK
+Helpful (27) | Not helpful (3) | Report | Share
+</div>
+
+We use cookies to improve your experience. Accept | Manage preferences

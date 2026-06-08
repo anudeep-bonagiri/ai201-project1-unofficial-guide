@@ -1,0 +1,25 @@
+r/UTSA  •  Posted by u/planning_ahead_cs  •  5 mo. ago
+
+What order should I take the core CS classes in? (UTSA CS)
+
+Sophomore CS major trying to map out my next few semesters. What's a sane order for the core sequence so I don't overload myself?
+
+61 Upvotes  •  Share  •  Save  •  Hide  •  Report
+
+level 1  •  u/senior_sendoff  •  5 mo. ago
+General path most people follow: CS 1713 Intro (Python, take Boudreaux) then CS 2123 Data Structures (Patel, C and pointers) since that's the gatekeeper for everything. After 2123 you can branch into CS 3343 Algorithms, CS 3733 Operating Systems, CS 3853 Architecture, and CS 3723 Programming Languages.
+84 points  •  Reply  •  Share  •  Report
+
+level 2  •  u/deadlock_dan  •  5 mo. ago
+And again for the people in the back: do not stack OS (3733) and Algorithms (3343) in the same semester. Both are workload monsters. I split them and was much happier.
+67 points  •  Reply  •  Share  •  Report
+
+level 1  •  u/balance_is_key  •  5 mo. ago
+Pair a hard class with a lighter one. So if you're taking Reyes OS, put Lindqvist Programming Languages (light, Haskell and Prolog) next to it, not Adeyemi Architecture (no curve, hard exams). Mixing one heavy and one light per semester keeps your GPA and sanity intact.
+52 points  •  Reply  •  Share  •  Report
+
+level 1  •  u/ml_bound  •  5 mo. ago
+Plan your prereqs for ML early. If you want Tanaka's CS 4783 senior year, make sure you've knocked out linear algebra and stats beforehand, because he assumes it and the class fills instantly so you can't afford to retake it.
+39 points  •  Reply  •  Share  •  Report
+
+About Community  •  r/UTSA  •  42k members  •  Created Jan 2012
